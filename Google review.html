@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nice Vision Optic Johor Jaya - 留评价</title>
+<style>
+body { font-family: Arial, sans-serif; padding: 20px; background: #f9f9f9; }
+h1 { color: #333; text-align: center; }
+.container { max-width: 500px; margin: auto; background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+button { background-color: #4CAF50; color: white; border: none; padding: 8px 12px; border-radius: 5px; cursor: pointer; margin-top: 5px; }
+button:hover { background-color: #45a049; }
+.review-text { background: #f1f1f1; padding: 10px; border-radius: 5px; margin-bottom: 10px; }
+.google-btn { display: block; width: 100%; text-align: center; margin-top: 20px; padding: 12px; font-size: 16px; }
+</style>
+</head>
+<body>
+
+<div class="container">
+<h1>感谢您光临 Nice Vision Optic Johor Jaya ❤️</h1>
+<p>请选择一句好评并复制，然后点击按钮去 Google 留评价 📝</p>
+
+<div class="review-text" id="r1">服务非常专业，验光耐心又仔细，体验很满意！</div>
+<button onclick="copyText('r1')">复制 ✅</button>
+
+<div class="review-text" id="r2">员工态度友善，让人感到很舒适，会推荐朋友来！</div>
+<button onclick="copyText('r2')">复制 ✅</button>
+
+<div class="review-text" id="r3">店里环境干净整洁，体验很棒！</div>
+<button onclick="copyText('r3')">复制 ✅</button>
+
+<div class="review-text" id="r4">眼镜质量很好，镜片清晰，戴起来很舒适！</div>
+<button onclick="copyText('r4')">复制 ✅</button>
+
+<div class="review-text" id="r5">款式选择多，质量出色，价格合理！</div>
+<button onclick="copyText('r5')">复制 ✅</button>
+
+<div class="review-text" id="r6">整体体验非常好，下次还会再来！</div>
+<button onclick="copyText('r6')">复制 ✅</button>
+
+<!-- Google Review 按钮 -->
+<a href="https://g.page/r/CWQ6oS4buVX2EAE/review" target="_blank">
+<button class="google-btn">去 Google 留评价 📝</button>
+</a>
+
+</div>
+
+<script>
+function copyText(id) {
+    var text = document.getElementById(id).innerText;
+    navigator.clipboard.writeText(text).then(function() {
+        alert('已复制好评 ✅');
+    }, function(err) {
+        alert('复制失败，请手动复制');
+    });
+}
+</script>
+
+</body>
+</html>
